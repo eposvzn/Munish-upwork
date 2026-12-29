@@ -9,7 +9,7 @@
 
 An ongoing SEO engagement for an online board game retailer in Canada. Ranking keywords in Canada grew from 1,721 to 4,734, Google Shopping (organic) revenue rose 81% year on year, and the store gained a presence in AI search.
 
-> **Google Shopping (organic) revenue +81%%: CA$6,372 → CA$11,543.** Purchases from this channel rose from 55 to 77 (GA4 Organic Shopping channel, 2025 vs 2026).
+> **Google Shopping (organic) revenue +81%: CA$6,372 → CA$11,543.** Purchases from this channel rose from 55 to 77 (GA4 Organic Shopping channel, 2025 vs 2026).
 
 ## Results at a glance
 
